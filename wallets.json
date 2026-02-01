@@ -1,0 +1,31 @@
+{
+  "pollingIntervalMs": 30000,
+  "wallets": [
+    {
+      "address": "0xd82079c0d6b837bad90abf202befc079da5819f6",
+      "label": "Maze8"
+    },
+    {
+      "address": "0x68fe61f3e8db264be65d7cc830acce13e660b25d",
+      "label": "Articulatea"
+    },
+    {
+      "address": "0x5fbda3012b33020fd58265779b2836575d8cfb37",
+      "label": "x88423"
+    },
+    {
+      "address": "0x5ee1c416fbe1c3e6a8bc51b74dd816c43276e116",
+      "label": "WuTangClan"
+    },
+
+    {
+      "address": "0x9c2617462567859fcf5764e03b9a687ebca274bc",
+      "label": "Spas12"
+    },
+
+    {
+      "address": "0xcb3143ee858e14d0b3fe40ffeaea78416e646b02",
+      "label": "no nam"
+    }
+  ]
+}
